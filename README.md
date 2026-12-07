@@ -1,5 +1,7 @@
 # opencode-btw
 
+> **No longer maintained.** This repository is archived, and the `opencode-btw` package on npm is deprecated.
+
 Hint injection plugin for [OpenCode](https://opencode.ai) — nudge the model mid-task without interrupting its flow.
 
 When the model is stuck in a loop or heading in the wrong direction, `/btw` lets you inject a hint into its context without sending a new message. The hint is picked up on the next LLM call, including during tool loops.
